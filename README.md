@@ -94,3 +94,4 @@ Ver `src/services/integrations.service.ts` y `src/types/index.ts`.
 ## Licencia
 
 Privado — © 2026 FYRA
+# FYRAX
